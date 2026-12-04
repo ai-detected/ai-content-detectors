@@ -74,6 +74,7 @@ If you want tools to detect AI images, videos, and audio (yes, even deepfakes), 
  
  ### E
  - [EduLinkAI](https://edulinkai.com/checker-ai/) - Detects AI-written text in academic assignments.
+ - [EndSchool](https://endschool.today) - Free AI detector checked against Pangram; for humanized results it also shows the independent detectors' own downloadable screenshots (Originality.ai, GPTZero) of the exact text.
 
  ### F
  - [Free AI Checker](https://www.freeaichecker.com/check) - Mysterious no-cost tool. Best for personal use.
